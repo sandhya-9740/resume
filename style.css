@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #f4f6f9;
+    color: #222;
+}
+
+/* HEADER */
+header {
+    background: #0a2540;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.buttons a {
+    display: inline-block;
+    margin: 15px 10px;
+    padding: 12px 30px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* SECTIONS */
+section {
+    max-width: 900px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+h2 {
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+/* SKILLS */
+.skills span {
+    display: inline-block;
+    background: #e8f0ff;
+    color: #0a2540;
+    padding: 8px 18px;
+    margin: 8px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* FOOTER */
+footer {
+    background: #0a2540;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
